@@ -1,4 +1,5 @@
 type: iodocument
+
 ```
 ☁️  cloudevents.Event
 Context Attributes,              
@@ -21,7 +22,9 @@ Data,
   }                                  
 ```
 source: graph.node
-subjection: < NODE LABEL(s) delimited by ,>
+
+subjection: {{ NODE LABEL(s) delimited by , }}
+
 type: created
 ```
   cloudevents.Event                                                                                                                                                                                                                                                                                     [52/1429]
@@ -88,8 +91,11 @@ Data,
 ```
 
 source: graph.relationship
+
 subject: {{ RELATIONSHIP_LABEL }}
+
 type: created
+
 ```
   cloudevents.Event
 Context Attributes,
